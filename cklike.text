@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>my wp</title>
+    </head>
+<body text-align:center;>
+    <h1>test click</h1>  
+<p id="speed">speed click:0</p>
+
+<button onclick="myaddsount()" style="padding: 20px 10px;" button.get:center>
+    click
+</button>
+    <script>    
+  let speed = 0;
+  function myaddsount(){
+speed = speed + 1;
+document.getElementById("speed").innerHTML = "speed click:" + speed;
+
+   }
+   
+   
+   
+   
+   
+   </script>
+
+
+
+
+</body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</html>
